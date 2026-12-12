@@ -1,7 +1,5 @@
 
 
-<img width="1670" height="942" alt="Napredna neon auto-kuća" src="https://github.com/user-attachments/assets/202e9c9c-8835-4f50-b72b-02ada62f75b9" />
-
 
 # 🚗 Modern Car Dealership for FiveM
 
